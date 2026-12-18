@@ -8,8 +8,10 @@
 // don't worry about uppercase vowels
 // y is not considered a vowel for this kata
 
-// my solution
 
+
+
+// my solution
 
 function shortcut (string) {
     return string.replace(/a|e|i|o|u/g, "");
